@@ -1,0 +1,337 @@
+body{
+    background-color: rgb(231, 126, 193);
+    background-image: url('logo.png');
+    background-size: cover;
+    background-attachment: fixed;
+    font-weight: bold;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body::before{
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(red, green, blue, alpha);
+    z-index: -1;
+}
+nav{
+    background-color: black;
+    padding: 20px 20px;
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 2px 5px goldenrod;
+}
+nav a{
+    margin-right: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    color: brown;
+    letter-spacing: 2px;
+    font-weight: bold;transition: 0.3s;
+    padding: 10px 15px;
+}
+nav a:hover{
+    color: blue;
+    background-color: orange;
+    border-radius: 10px;
+    
+}
+nav a.active{
+    color: blueviolet;
+    border-bottom: 2px solid green;
+}
+.marquee{
+    width: 50%;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+}
+.perfume{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: inline-block;
+    margin-right: 30px;
+    animation: moveLeft 10s linearinfinite;
+}
+@keyframes moveLeft {
+    0%{ transform: translateX(100%);}
+    100%{ transform: translateX(-100%);}
+}
+#shopBtn{
+    padding: 10px 20px;
+    background-color: orange;
+    color: white;
+    border: 2px solid black;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 5px;
+    display: inline;
+    font-weight: bold;
+    cursor: pointer;
+}
+#shopBtn:hover{
+    background-color: blue;
+}
+.buyBtn{
+    background-color: aqua;
+    padding: 5px 10px;
+    color: maroon;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-top: 5px;
+    display: inline;
+}
+.buyBtn:hover{
+    background-color: blueviolet;
+    transform: scale(1.05);
+}
+#exploreBtn{
+    padding: 10px 20px;
+    background-color: orange;
+    color: white;
+    border: 2px solid black;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 5px;
+    display: inline;
+    font-weight: bold;
+    cursor: pointer;
+}
+#exploreBtn:hover{
+    background-color: blue;
+    color: white;
+}
+#perfume1, #perfume2{
+    display: none;
+    text-align: center;
+    margin-top: 15px;
+}
+#perfume1 img, #perfume2 img{
+     width: 150px;
+     border-radius: 5px;
+}
+#perfume1 button, #perfume2 button{
+    padding: 5px 10px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+#perfume1 button:hover, #perfume2 button:hover{
+    background-color: darkorange;
+}
+.contact-form{
+max-width: 500px;
+margin: 50px auto;
+padding: 30px;
+background-color: white;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgba(red, green, blue, alpha);
+font-family: arial,sans-serif;
+}
+.contact-form h2{
+    text-align: justify;
+    margin-bottom: 5px;
+    color: blue;
+}
+.contact-form lable {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: aqua;
+}
+.contact-form input,.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: plum;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.contact-form input:focus, .contact-form textarea:focus{
+    background-color: white;
+    box-shadow: 0 0 5px red;
+    outline: none;
+}
+.contact-form button{
+    width: 100px;
+    padding: 7px;
+    background-color: aqua;
+    border: none;
+    border-radius: 10px;
+    color: orangered;
+    font-size: 13px;
+    cursor: pointer;
+}
+.contact-form button:hover{
+    background-color: black;
+    box-shadow: 0 4px 10px rgba(red, green, blue, alpha);
+}
+.products-section{
+    text-align: center;
+    padding: 40px;
+}
+.product-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.product-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(red, green, blue, alpha);
+    background-color: #f7e7b0;
+}
+.products-section {
+    text-align: center;
+    padding: 40px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px; 
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    background-color: #f7e7b0;
+}
+
+.rating {
+    margin: 10px 0;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card button {
+    margin-top: 10px;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.product-card button:hover {
+    background-color: orange;
+}
+.rating i {
+    color: black;
+    font-size: 18px;
+    margin: 2px;
+    cursor: pointer;
+}
+.rating i:hover{
+    color: orange;
+}
+.rating-line{
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+.rate-text{
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+.product-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    margin: 20px;          
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;         
+    object-fit: cover;
+}
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-form input {
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    width: 220px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.search-form input:focus {
+    outline: none;
+    border-color: blue;
+    box-shadow: 0 0 5px rgba(0,0,255,0.5);
+}
+.search-form button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;       
+    height: 36px;      
+    border-radius: 50%; 
+    border: none;
+    cursor: pointer;
+    font-size: 16px;   
+    transition: 0.3s;
+}
+.search-btn {
+    background-color: blue;
+    color: white;
+}
+.search-btn:hover {
+    background-color: orangered;
+}
+.mic-button {
+    background-color: blue;
+    color: white;
+}
+.mic-button:hover {
+    background-color: blue;
+}

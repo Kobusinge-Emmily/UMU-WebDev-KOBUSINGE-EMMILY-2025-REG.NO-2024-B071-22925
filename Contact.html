@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmily Scents & Fragrance lounge</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="About Us.html">About</a>
+    <a href="Products.html">Products</a>
+    <a href="Contact.html">Contact</a>
+<form class="search-form">
+    <input type="text" id="search-input" placeholder="Search the site...">
+    <button type="submit"><i class="fa fa-search"></i></button>
+    <button type="button" class="mic-button"><i class="fa fa-microphone"></i></button>
+</form>
+
+
+    </nav>
+    <div onsubmit="return validateContactForm()">
+    <form class="contact-form">
+        <h2>Contact Us</h2>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required><br><br>
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+        <label>Phone Number:</label><br>
+        <input type="text" name="phone"><br><br>
+        <label>Subject:</label><br>
+        <input type="text" name="subject"><br><br>
+        <textarea name="message" rows="5" required></textarea><br><br>
+        <button type="submit">Send Message</button>
+    </form>
+    </div>
+</body>
+</html>
